@@ -1,0 +1,8 @@
+Time resolution is 1 ps
+$time , a = 000  b = 000   y = xxx  w = 000  c = xxx  x = xxx  s = 0 d = 0 e = 0 r = 0 sel = 0 f =010 
+$time , a = 001  b = 000   y = xxx  w = 001  c = xxx  x = xxx  s = 0 d = 0 e = 0 r = 0 sel = 0 f =010 
+$time , a = 011  b = 001   y = xxx  w = 100  c = xxx  x = xxx  s = 0 d = 0 e = 1 r = 0 sel = 0 f =010 
+$time , a = 111  b = 010   y = xxx  w = 001  c = xxx  x = xxx  s = 1 d = 0 e = 0 r = 0 sel = 0 f =010 
+$time , a = 111  b = 000   y = xxx  w = 111  c = xxx  x = xxx  s = 0 d = 0 e = 0 r = 0 sel = 0 f =010 
+$time , a = 000  b = 111   y = xxx  w = 111  c = xxx  x = xxx  s = 0 d = 0 e = 0 r = 0 sel = 0 f =010 
+$finish called at time : 60 ns : File "C:/Users/deyas/daark h/ALU_project/ALU_project.srcs/sim_1/new/verification.v" Line 53
